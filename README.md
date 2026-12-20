@@ -4,7 +4,7 @@ I am a Second-Year Student at SPŠE Ječná in Prague. I have just started my jo
 
 Skills: C#
 
-- 🔭 I’m currently working on school projects/assignment 
+- 🔭 I’m currently working on school projects/assignments
 - 🌱 I’m currently learning C# 
 - 🤔 I’m looking for help with anything  
 - 📫 How to reach me: jakub.frankie.franek@gmail.com 
